@@ -1,0 +1,6 @@
+{
+  "name": "Motion Designer Portfolio",
+  "description": "Creative and handmade Telegram Mini App portfolio for a professional motion designer with 3D elements, doodles, and dynamic video showcases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
