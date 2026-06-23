@@ -159,7 +159,7 @@ export default function App() {
                   className="w-12 h-12 rounded-full border-2 border-[#4A3E3D] overflow-hidden bg-white shadow-xs cursor-pointer hover:rotate-3 transition-transform relative group active:scale-95"
                 >
                   <img
-                    src="/src/assets/images/motion_designer_avatar_1782208288828.jpg"
+                    src="/src/assets/images/motion_designer_avatar_1782209002098.jpg"
                     alt="Motion Designer Avatar"
                     className="w-full h-full object-cover"
                     referrerPolicy="no-referrer"
@@ -185,7 +185,7 @@ export default function App() {
                     <div className="flex items-start gap-4">
                       <div className="w-16 h-16 rounded-full border border-[#4A3E3D] overflow-hidden shrink-0">
                         <img 
-                          src="/src/assets/images/motion_designer_avatar_1782208288828.jpg" 
+                          src="/src/assets/images/motion_designer_avatar_1782209002098.jpg" 
                           alt="Vlad Avatar" 
                           className="w-full h-full object-cover"
                           referrerPolicy="no-referrer"
